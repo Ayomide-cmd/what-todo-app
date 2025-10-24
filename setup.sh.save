@@ -1,0 +1,2 @@
+  #!/bin/bash# Create directories firstmkdir -p src/{assets/styles,components,composables,stores,types,utils}mkdir -p public# Create filestouch src/main.tstouch src/App.vuetouch src/vite-env.d.tstouch src/types/todo.tstouch src/utils/crdt.tstouch src/composables/useIndexedDB.tstouch src/stores/todoStore.tstouch src/components/TodoInput.vuetouch src/components/TodoItem.vuetouch src/components/TodoList.vuetouch src/assets/styles/main.csstouch public/index.htmltouch vite.config.tstouch tsconfig.jsontouch tsconfig.node.jsonecho "✅ All files and folders created!"
+
